@@ -57,7 +57,7 @@
     id: 'energychain',
     title: { en: 'Energy Chains', hr: 'Lanci pretvorbe energije' },
     summary: {
-      en: 'Follow energy from a source through a converter to an appliance and see how much is spread out as heat, tilt a solar panel towards the Sun, and add up the electricity used at home.',
+      en: 'Follow energy from a source through a converter to an appliance and see how much is spread out as heat. Tilt a solar panel towards the Sun and add up the electricity used at home.',
       hr: 'Prati energiju od izvora preko pretvornika do trošila i pogledaj koliko se rasprši kao toplina. Nagni sunčanu ploču prema Suncu i zbroji električnu energiju potrošenu kod kuće.'
     },
     tasks: [

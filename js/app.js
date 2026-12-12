@@ -165,6 +165,7 @@
     current.sim = null;
   }
 
+  let lastAnimKey = '';
   function render() {
     const r = parseHash();
     teardown();
@@ -195,6 +196,9 @@
       case 'drills': FizMore.renderDrills(main); break;
       default: main.appendChild(el('p', { class: 'empty', text: t('common.notFound') }));
     }
+    const animKey = r.view + '|' + (r.topic || '') + '|' + (r.tab || '');
+    main.classList.toggle('page-enter', animKey !== lastAnimKey);
+    lastAnimKey = animKey;
     $('#foot').textContent = t('footer');
     document.querySelectorAll('[data-i18n]').forEach(n => { n.textContent = t(n.getAttribute('data-i18n')); });
     $('#themeBtn').title = t('common.theme');
@@ -271,7 +275,7 @@
       ctx.strokeStyle = theme.muted; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(bx, by); ctx.stroke();
       ctx.fillStyle = theme.c8; ctx.beginPath(); ctx.arc(bx, by, 11, 0, Math.PI * 2); ctx.fill();
       balls.forEach(b => { ctx.fillStyle = theme[b.c]; ctx.beginPath(); ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2); ctx.fill(); });
-      K.text(ctx, 'g = 9,81 m/s²', 12, h - 24, { font: 'bold 13px ' + theme.fontDisplay, color: theme.fg });
+      K.text(ctx, lang === 'hr' ? 'g = 9,81 m/s²' : 'g = 9.81 m/s²', 12, h - 24, { font: 'bold 13px ' + theme.fontDisplay, color: theme.fg });
     }
     function frame(now) {
       const dt = last ? Math.min(0.05, (now - last) / 1000) : 0; last = now;
@@ -718,9 +722,24 @@
     ]));
     main.appendChild(el('div', { class: 'section-head' }, [el('h2', { text: t('progress.badges') })]));
     const bg = el('div', { class: 'badges' });
-    const BADGE_GLYPH = { firstQuiz: '✓', perfect: '★', reader: '📖', explorer: '🧭', scientist: '🔬', bilingual: 'EN/HR', streak3: '🔥', master: '🏆', solver: '∑', hard: '💪', thinker: '💡', experimenter: '🧪', predictor: '🔮', examAce: '5' };
+    const BADGE_ICON = {
+      firstQuiz: '<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/>',
+      perfect: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
+      reader: '<path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/>',
+      explorer: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+      scientist: '<path d="M9 3h6M10 3v6L5 19a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7.5 15h9"/>',
+      bilingual: '<path d="M3 5h8M7 3v2M5 5c0 4 2 7 6 8M9 5c-1 4-3 7-6 8"/><path d="M13 21l4-9 4 9M14.5 18h5"/>',
+      streak3: '<path d="M12 3c1 3 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4 2.5-5 0 2 .8 3.5 2.3 3.5C11.8 9 11 6 12 3z"/>',
+      master: '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 21h6M10 17h4"/>',
+      solver: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h3.5"/>',
+      hard: '<path d="M3 20l7-12 4 6 2-3 5 9z"/><path d="M10 8l1.5 2.5"/>',
+      thinker: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.5.4.5 1 .5 1.6V16h6v-.5c0-.6 0-1.2.5-1.6A6 6 0 0 0 12 3z"/>',
+      experimenter: '<path d="M7 3h10M9 3v12a3 3 0 0 0 6 0V3"/><path d="M9 10h6"/>',
+      predictor: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/>',
+      examAce: '<circle cx="12" cy="9" r="6"/><path d="M8.5 13.8L7 22l5-3 5 3-1.5-8.2"/>'
+    };
     Object.keys(BADGES).forEach(id => bg.appendChild(el('div', { class: 'badge' + (progress.badges[id] ? '' : ' locked') }, [
-      el('span', { class: 'badge-icon', text: BADGE_GLYPH[id] || '•' }), el('div', null, [el('b', { text: t('badges.' + id + '.t') }), el('span', { text: t('badges.' + id + '.d') })])])));
+      el('span', { class: 'badge-icon', html: svgIcon(BADGE_ICON[id] || BADGE_ICON.firstQuiz, 26) }), el('div', null, [el('b', { text: t('badges.' + id + '.t') }), el('span', { text: t('badges.' + id + '.d') })])])));
     main.appendChild(bg);
     main.appendChild(el('div', { class: 'section-head' }, [el('h2', { text: t('sections.topics') })]));
     const wrap = el('div', { class: 'table-wrap' });
@@ -792,6 +811,8 @@
     b.addEventListener('click', () => setLang(b.dataset.lang));
   });
   $('#themeBtn').addEventListener('click', toggleTheme);
+  const skip = document.querySelector('.skip-link');
+  if (skip) skip.addEventListener('click', () => { const m = $('#main'); m.focus({ preventScroll: true }); m.scrollIntoView({ block: 'start' }); });
   $('#themeBtn').title = t('common.theme');
 
   // ---------- boot ----------

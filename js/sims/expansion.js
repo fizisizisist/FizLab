@@ -61,8 +61,8 @@
     id: 'expansion',
     title: { en: 'Thermal Expansion', hr: 'Toplinsko rastezanje' },
     summary: {
-      en: 'Heat things up and watch them grow: a rail that needs a gap, a bimetal strip that bends, a ball that no longer fits its ring, a thermometer you calibrate yourself and a balloon on a warm bottle.',
-      hr: 'Zagrij tijela i promatraj kako se šire: tračnica kojoj treba razmak, bimetalna traka koja se savija, kuglica koja više ne prolazi kroz prsten, termometar koji sam baždariš i balon na toploj boci.'
+      en: 'Heat things up and watch them grow. Try a rail that needs a gap, a bimetal strip that bends and a ball that no longer fits through its ring. Then calibrate your own thermometer and put a balloon on a warm bottle.',
+      hr: 'Zagrij tijela i promatraj kako se šire. Isprobaj tračnicu kojoj treba razmak, bimetalnu traku koja se savija i kuglicu koja više ne prolazi kroz prsten. Zatim baždari vlastiti termometar i stavi balon na toplu bocu.'
     },
     tasks: [
       { en: 'Rails: a 25 m steel rail warms from 20 °C to 60 °C. How many millimetres does it grow? How big must the gap be so that it never buckles?', hr: 'Tračnice: čelična tračnica duga 25 m zagrije se s 20 °C na 60 °C. Za koliko se milimetara produlji? Koliki mora biti razmak da se tračnica nikad ne izvije?' },

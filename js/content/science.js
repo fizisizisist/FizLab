@@ -130,8 +130,8 @@
     ],
 
     funFact: {
-      en: 'Until 2019 the kilogram was defined by a single platinum-iridium cylinder kept in a vault near Paris. Over a century its mass drifted by about 50 micrograms compared with its official copies, roughly the mass of a grain of fine sand, so scientists redefined the kilogram using a constant of nature that can never change.',
-      hr: 'Do 2019. godine kilogram je bio određen jednim jedinim valjkom od platine i iridija koji se čuva u trezoru kraj Pariza. Tijekom stoljeća njegova se masa u odnosu na službene kopije promijenila za oko 50 mikrograma, otprilike kolika je masa zrnca sitnog pijeska, pa su znanstvenici kilogram iznova definirali pomoću prirodne konstante koja se nikad ne mijenja.'
+      en: 'Until 2019 the kilogram was defined by a single platinum-iridium cylinder kept in a vault near Paris. Over a century its mass changed by about 50 micrograms compared with its official copies. That is roughly the mass of a grain of fine sand. So scientists redefined the kilogram using a constant of nature that can never change.',
+      hr: 'Do 2019. godine kilogram je bio određen jednim jedinim valjkom od platine i iridija koji se čuva u trezoru kraj Pariza. Tijekom stoljeća njegova se masa u odnosu na službene kopije promijenila za oko 50 mikrograma. To je otprilike masa zrnca sitnog pijeska. Zato su znanstvenici kilogram iznova definirali pomoću prirodne konstante koja se nikad ne mijenja.'
     },
 
     experiment: {

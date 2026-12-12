@@ -10,8 +10,8 @@
            hr: 'Voda u čaši ima masu 200 g. Iva u nju doda 10 g šećera i miješa dok se šećer više ne vidi. Ana kaže: „Masa je i dalje 200 g, šećer je nestao.“ Marko kaže: „Masa je 210 g, sav je šećer još u čaši.“ Petra kaže: „Malo manje od 210 g jer je otopljeni šećer lakši.“ Tko ima pravo?' },
       options: [ { en: 'Ana', hr: 'Ana' }, { en: 'Marko', hr: 'Marko' }, { en: 'Petra', hr: 'Petra' }, { en: 'none of them', hr: 'nitko od njih' } ],
       answer: 1,
-      explain: { en: 'Dissolving does not destroy matter. The sugar breaks up into molecules too small to see, which spread among the water molecules, but every one of them is still in the glass, so the masses add up to 210 g. You can taste the sugar, and you get it back if you let the water evaporate.',
-                 hr: 'Otapanjem tvar ne nestaje. Šećer se razdvoji na molekule premalene da bismo ih vidjeli i one se rasporede među molekulama vode, ali sve su i dalje u čaši, pa se mase zbrajaju: ukupno je 210 g. Šećer možeš okusiti, a dobit ćeš ga natrag ako pustiš da voda ispari.' },
+      explain: { en: 'Dissolving does not destroy matter. The sugar breaks up into molecules too small to see, and they spread among the water molecules. But every one of them is still in the glass, so the masses add up to 210 g. You can taste the sugar, and you get it back if you let the water evaporate.',
+                 hr: 'Otapanjem tvar ne nestaje. Šećer se razdvoji na molekule premalene da bismo ih vidjeli i one se rasporede među molekulama vode. No sve su i dalje u čaši, pa se mase zbrajaju: ukupno je 210 g. Šećer možeš okusiti, a dobit ćeš ga natrag ako pustiš da voda ispari.' },
       misconception: { en: 'Many pupils believe that what can no longer be seen is no longer there, or that it has lost its weight. Mass is conserved in dissolving, melting and evaporating.',
                        hr: 'Mnogi učenici vjeruju da onoga što se više ne vidi više nema ili da je izgubilo težinu. Masa je očuvana pri otapanju, taljenju i isparavanju.' } },
 
@@ -36,8 +36,8 @@
       q: { en: 'Four solid bodies float on a lake. Rank them from the one with the largest part of its volume under water to the one with the smallest part under water.',
            hr: 'Četiri puna tijela plutaju na jezeru. Poredaj ih od onoga kojemu je najveći dio obujma pod vodom do onoga kojemu je pod vodom najmanji dio.' },
       items: [ { en: 'a 50 kg block of ice (density 0.92 g/cm³)', hr: 'blok leda mase 50 kg (gustoća 0,92 g/cm³)' }, { en: 'a 500 kg oak log (density 0.70 g/cm³)', hr: 'hrastov trupac mase 500 kg (gustoća 0,70 g/cm³)' }, { en: 'a 20 g pine cube (density 0.50 g/cm³)', hr: 'kockica od borovine mase 20 g (gustoća 0,50 g/cm³)' }, { en: 'a 2 kg sheet of cork (density 0.24 g/cm³)', hr: 'ploča od pluta mase 2 kg (gustoća 0,24 g/cm³)' } ],
-      explain: { en: 'The part of a floating body that is under water equals its density divided by the density of water (1 g/cm³): ice 92 %, oak 70 %, pine 50 %, cork 24 %. Mass and size play no role: the 500 kg log floats higher than the 50 kg block of ice, and a larger part of the 20 g cube is under water than of the 2 kg sheet of cork.',
-                 hr: 'Udio obujma plutajućeg tijela koji je pod vodom jednak je omjeru njegove gustoće i gustoće vode (1 g/cm³): led 92 %, hrast 70 %, bor 50 %, pluto 24 %. Masa i veličina nisu važne: trupac od 500 kg izdiže se iz vode više nego blok leda od 50 kg, a kockici od 20 g pod vodom je veći dio nego ploči pluta od 2 kg.' } },
+      explain: { en: 'The part of a floating body that is under water equals its density divided by the density of water (1 g/cm³). That gives ice 92 %, oak 70 %, pine 50 % and cork 24 %. Mass and size play no role. The 500 kg log floats higher than the 50 kg block of ice. And the small 20 g cube has a larger part under water than the 2 kg sheet of cork.',
+                 hr: 'Udio obujma plutajućeg tijela koji je pod vodom jednak je omjeru njegove gustoće i gustoće vode (1 g/cm³). Tako dobiješ: led 92 %, hrast 70 %, bor 50 % i pluto 24 %. Masa i veličina nisu važne. Trupac od 500 kg izdiže se iz vode više nego blok leda od 50 kg. I mala kockica od 20 g ima pod vodom veći dio obujma nego ploča pluta od 2 kg.' } },
 
     /* ---------- MOTION / GIBANJE ---------- */
     { id: 't2-graph-height-vs-slope', topic: 'motion', type: 'mc', format: 'compare', level: 2,
@@ -63,8 +63,8 @@
     { id: 't2-rank-speeds-units', topic: 'motion', type: 'rank', level: 2,
       q: { en: 'Rank from the fastest to the slowest.', hr: 'Poredaj od najbržeg do najsporijeg.' },
       items: [ { en: 'a car driving through town at 50 km/h', hr: 'automobil koji gradom vozi 50 km/h' }, { en: 'a racing cyclist at 12 m/s', hr: 'biciklist koji na utrci vozi 12 m/s' }, { en: 'a sprinter who runs 100 m in 10 s', hr: 'sprinter koji 100 m pretrči za 10 s' }, { en: 'a tram that covers 300 m in one minute', hr: 'tramvaj koji u jednoj minuti prijeđe 300 m' } ],
-      explain: { en: 'Convert everything to m/s (divide km/h by 3.6): the car 50 km/h ≈ 13.9 m/s, the cyclist 12 m/s, the sprinter 100 m / 10 s = 10 m/s, the tram 300 m / 60 s = 5 m/s. You can compare speeds only when they are in the same unit.',
-                 hr: 'Sve pretvori u m/s (km/h podijeli s 3,6): automobil 50 km/h ≈ 13,9 m/s, biciklist 12 m/s, sprinter 100 m / 10 s = 10 m/s, tramvaj 300 m / 60 s = 5 m/s. Brzine možeš uspoređivati tek kad su izražene u istoj jedinici.' } },
+      explain: { en: 'Convert everything to m/s (divide km/h by 3.6). The car: 50 km/h ≈ 13.9 m/s; the cyclist: 12 m/s; the sprinter: 100 m / 10 s = 10 m/s; the tram: 300 m / 60 s = 5 m/s. You can compare speeds only when they are in the same unit.',
+                 hr: 'Sve pretvori u m/s (km/h podijeli s 3,6). Automobil: 50 km/h ≈ 13,9 m/s; biciklist: 12 m/s; sprinter: 100 m / 10 s = 10 m/s; tramvaj: 300 m / 60 s = 5 m/s. Brzine možeš uspoređivati tek kad su izražene u istoj jedinici.' } },
 
     { id: 't2-estimate-crossing-street', topic: 'motion', type: 'num', level: 1,
       q: { en: 'Estimate how many seconds you need to cross a street 12 m wide at a normal walking pace.',
@@ -99,8 +99,8 @@
            hr: 'Dinamometrom vučeš ciglu po stolu stalnom brzinom. Cigla leži na najvećoj plohi i dinamometar pokazuje 6 N. Sada istu ciglu na istom stolu postaviš na usku bočnu plohu i opet je vučeš stalnom brzinom. Što pokazuje dinamometar?' },
       options: [ { en: 'About 6 N, the same as before', hr: 'Oko 6 N, jednako kao prije' }, { en: 'Less than 6 N, because the contact area is smaller', hr: 'Manje od 6 N jer je dodirna površina manja' }, { en: 'More than 6 N, because the brick digs into the table more', hr: 'Više od 6 N jer se cigla jače utiskuje u stol' }, { en: 'It cannot be predicted without knowing the area', hr: 'Ne može se predvidjeti bez poznavanja površine' } ],
       answer: 0,
-      explain: { en: 'Sliding friction depends on how hard the two surfaces are pressed together (here the weight of the brick) and on what the surfaces are made of, but practically not on the size of the contact area. On the narrow side the area is smaller, but every square centimetre is pressed harder, and the two effects cancel. Because the speed is steady, the pull equals the friction, about 6 N in both cases.',
-                 hr: 'Trenje klizanja ovisi o tome kolikom su silom dvije plohe pritisnute jedna na drugu (ovdje je to težina cigle) i o vrsti ploha, ali praktički ne ovisi o veličini dodirne površine. Na uskoj plohi površina je manja, ali je svaki kvadratni centimetar jače pritisnut, pa se ta dva učinka poništavaju. Budući da je brzina stalna, vučna sila jednaka je sili trenja, u oba slučaja oko 6 N.' },
+      explain: { en: 'Sliding friction depends on how hard the two surfaces are pressed together (here by the weight of the brick) and on what they are made of. It hardly depends on the size of the contact area. On the narrow side the area is smaller, but every square centimetre is pressed harder, and the two effects cancel. Because the speed is steady, the pull equals the friction, about 6 N in both cases.',
+                 hr: 'Trenje klizanja ovisi o tome kolikom su silom dvije plohe pritisnute jedna na drugu (ovdje je to težina cigle) i o tome od čega su plohe. O veličini dodirne površine gotovo ne ovisi. Na uskoj plohi površina je manja, ali je svaki kvadratni centimetar jače pritisnut, pa se ta dva učinka poništavaju. Budući da je brzina stalna, vučna sila jednaka je sili trenja, u oba slučaja oko 6 N.' },
       misconception: { en: '"A bigger contact area gives more friction" seems obvious, but for dry solid surfaces it is not true. Friction grows with the pressing force and changes with the materials, not with the area.',
                        hr: '„Veća dodirna površina daje veće trenje“ čini se očitim, ali za suhe čvrste plohe to ne vrijedi. Trenje raste sa silom kojom su plohe pritisnute jedna na drugu i ovisi o vrsti materijala, a ne o površini.' } },
 
@@ -169,7 +169,7 @@
       q: { en: 'A 30 cm ruler is balanced at its middle on the edge of a pencil. You put a 60 g eraser on it, 4 cm from the middle. How many centimetres from the middle, on the other side, must you put a 20 g pencil sharpener so that the ruler balances again?',
            hr: 'Ravnalo dugo 30 cm položeno je sredinom na olovku i u ravnoteži je. Na njega staviš gumicu mase 60 g, 4 cm od sredine. Koliko centimetara od sredine moraš s druge strane staviti šiljilo mase 20 g da bi ravnalo opet bilo u ravnoteži?' },
       answer: 12, min: 11.5, max: 12.5, unit: 'cm',
-      explain: { en: 'A lever balances when force × arm is the same on both sides, and since weight is proportional to mass we can compare mass × distance: 60 g · 4 cm = 20 g · x, so x = 12 cm. The sharpener is three times lighter, so it must lie three times farther from the support. Try it on your desk.',
+      explain: { en: 'A lever balances when force × arm is the same on both sides. Since weight is proportional to mass, we can compare mass × distance: 60 g · 4 cm = 20 g · x, so x = 12 cm. The sharpener is three times lighter, so it must lie three times farther from the support. Try it on your desk.',
                  hr: 'Poluga je u ravnoteži kad je umnožak sile i kraka s jedne strane jednak umnošku s druge strane. Budući da je težina proporcionalna masi, možemo uspoređivati umnoške mase i udaljenosti: 60 g · 4 cm = 20 g · x, pa je x = 12 cm. Šiljilo je tri puta lakše, pa mora ležati tri puta dalje od oslonca. Isprobaj to na svojoj klupi.' } },
 
     /* ---------- ENERGY / ENERGIJA ---------- */
@@ -206,11 +206,11 @@
     { id: 't2-rank-appliance-energy', topic: 'energy', type: 'rank', level: 2,
       q: { en: 'Rank from the most electrical energy used to the least.', hr: 'Poredaj od najviše utrošene električne energije do najmanje.' },
       items: [ { en: 'an oven of 2000 W, on for 1.5 h', hr: 'pećnica snage 2000 W, uključena 1,5 h' }, { en: 'a television of 100 W, on for 5 h', hr: 'televizor snage 100 W, uključen 5 h' }, { en: 'an LED bulb of 10 W, on for 20 h', hr: 'LED žarulja snage 10 W, uključena 20 h' }, { en: 'a kettle of 2000 W, on for 3 min', hr: 'kuhalo za vodu snage 2000 W, uključeno 3 min' } ],
-      explain: { en: 'Energy = power × time: the oven 2 kW · 1.5 h = 3 kWh, the television 0.1 kW · 5 h = 0.5 kWh, the LED bulb 0.01 kW · 20 h = 0.2 kWh, the kettle 2 kW · 0.05 h = 0.1 kWh. Power tells how fast energy is used, not how much: the powerful kettle uses the least, because it works for only a short time.',
-                 hr: 'Energija = snaga × vrijeme: pećnica 2 kW · 1,5 h = 3 kWh, televizor 0,1 kW · 5 h = 0,5 kWh, LED žarulja 0,01 kW · 20 h = 0,2 kWh, kuhalo 2 kW · 0,05 h = 0,1 kWh. Snaga govori koliko se brzo energija troši, a ne koliko je se ukupno potroši: snažno kuhalo potroši najmanje jer radi samo kratko.' } },
+      explain: { en: 'Energy = power × time. The oven uses 2 kW · 1.5 h = 3 kWh and the television 0.1 kW · 5 h = 0.5 kWh. The LED bulb uses 0.01 kW · 20 h = 0.2 kWh and the kettle 2 kW · 0.05 h = 0.1 kWh. Power tells how fast energy is used, not how much: the powerful kettle uses the least, because it works for only a short time.',
+                 hr: 'Energija = snaga × vrijeme. Pećnica potroši 2 kW · 1,5 h = 3 kWh, a televizor 0,1 kW · 5 h = 0,5 kWh. LED žarulja potroši 0,01 kW · 20 h = 0,2 kWh, a kuhalo 2 kW · 0,05 h = 0,1 kWh. Snaga govori koliko se brzo energija troši, a ne koliko je se ukupno potroši: snažno kuhalo potroši najmanje jer radi samo kratko.' } },
 
     { id: 't2-estimate-sljeme-climb-energy', topic: 'energy', type: 'num', level: 2,
-      q: { en: 'Estimate, in kJ, how much gravitational potential energy a 50 kg hiker gains by walking from the foot of Medvednica up to the top of Sljeme, a height difference of about 750 m. Use g = 10 N/kg.',
+      q: { en: 'Estimate, in kJ, how much gravitational potential energy a 50 kg hiker gains by walking from the foot of Medvednica up to the top of Sljeme. The height difference is about 750 m. Use g = 10 N/kg.',
            hr: 'Procijeni (u kJ) koliko gravitacijske potencijalne energije dobije planinar mase 50 kg kad se od podnožja Medvednice popne na Sljeme. Visinska razlika iznosi oko 750 m. Uzmi g = 10 N/kg.' },
       answer: 375, min: 350, max: 400, unit: 'kJ',
       explain: { en: 'Ep = m · g · h = 50 kg · 10 N/kg · 750 m = 375 000 J = 375 kJ. That is surprisingly little: a 100 g bar of chocolate holds about 2200 kJ. The body, however, turns only about a quarter of the energy from food into such work; the rest becomes heat, which is why you sweat on the way up.',
@@ -224,8 +224,8 @@
       answer: 0,
       explain: { en: 'Temperature tells how hot something is; heat is the energy that passes because of a temperature difference, and it also depends on the mass: Q = m · c · ΔT. Tea: 0.2 kg · 4200 J/(kg·°C) · 60 °C ≈ 50 kJ. Bath: 150 kg · 4200 J/(kg·°C) · 20 °C = 12 600 kJ, about 250 times more.',
                  hr: 'Temperatura govori koliko je tijelo toplo; toplina je energija koja prelazi zbog razlike temperatura, a ovisi i o masi: Q = m · c · ΔT. Čaj: 0,2 kg · 4200 J/(kg·°C) · 60 °C ≈ 50 kJ. Voda u kadi: 150 kg · 4200 J/(kg·°C) · 20 °C = 12 600 kJ, oko 250 puta više.' },
-      misconception: { en: '"Hotter means more heat." Temperature and heat are different quantities: a spark from a sparkler is hotter than 1000 °C, but it carries so little energy that it does not burn your hand.',
-                       hr: '„Toplije znači više topline.“ Temperatura i toplina različite su veličine: iskra prskalice ima temperaturu višu od 1000 °C, ali nosi tako malo energije da ti ne opeče ruku.' } },
+      misconception: { en: '"Hotter means more heat." Temperature and heat are different quantities. A spark from a sparkler is hotter than 1000 °C, but it carries so little energy that it does not burn your hand.',
+                       hr: '„Toplije znači više topline.“ Temperatura i toplina različite su veličine. Iskra prskalice ima temperaturu višu od 1000 °C, ali nosi tako malo energije da ti ne opeče ruku.' } },
 
     { id: 't2-ice-cube-cold-flows', topic: 'heat', type: 'mc', format: 'contentions', level: 1,
       q: { en: 'You hold an ice cube in your hand and your hand gets cold. Ana says: "Cold flows from the ice into my hand." Marko says: "Heat flows from my hand into the ice, and my hand cools because it loses energy." Petra says: "Both happen: cold goes into the hand and heat goes into the ice." Who is right?',
@@ -257,8 +257,8 @@
       q: { en: 'You pour 1 litre of water at 60 °C into 3 litres of water at 20 °C and stir. What is the final temperature, in °C? (Ignore heat losses to the surroundings.)',
            hr: 'U 3 litre vode temperature 20 °C uliješ 1 litru vode temperature 60 °C i promiješaš. Kolika je konačna temperatura (u °C)? (Zanemari gubitke topline u okolinu.)' },
       answer: 30, min: 29, max: 31, unit: '°C',
-      explain: { en: 'The warm water gives up exactly as much heat as the cold water takes in. There is three times more cold water, so its temperature changes three times less: it warms by 10 °C while the hot water cools by 30 °C, and they meet at 30 °C. Temperatures do not add up (80 °C is impossible), and the result is the simple middle (40 °C) only when the amounts are equal.',
-                 hr: 'Topla voda preda točno onoliko topline koliko hladna primi. Hladne vode ima tri puta više, pa joj se temperatura promijeni tri puta manje: ona se zagrije za 10 °C, a topla se ohladi za 30 °C, pa im se temperature izjednače na 30 °C. Temperature se ne zbrajaju (80 °C nije moguće), a rezultat je točno na sredini (40 °C) samo kad su količine vode jednake.' } },
+      explain: { en: 'The warm water gives up exactly as much heat as the cold water takes in. There is three times more cold water, so its temperature changes three times less. It warms by 10 °C while the hot water cools by 30 °C, and they meet at 30 °C. Temperatures do not add up (80 °C is impossible), and the result is the simple middle (40 °C) only when the amounts are equal.',
+                 hr: 'Topla voda preda točno onoliko topline koliko hladna primi. Hladne vode ima tri puta više, pa joj se temperatura promijeni tri puta manje. Ona se zagrije za 10 °C, a topla se ohladi za 30 °C, pa im se temperature izjednače na 30 °C. Temperature se ne zbrajaju (80 °C nije moguće), a rezultat je točno na sredini (40 °C) samo kad su količine vode jednake.' } },
 
     /* ---------- ELECTRICITY / ELEKTRICITET ---------- */
     { id: 't2-second-bulb-parallel', topic: 'electricity', type: 'mc', format: 'whatif', level: 3,
@@ -402,8 +402,8 @@
     { id: 't2-rank-distances-from-earth', topic: 'space', type: 'rank', level: 1,
       q: { en: 'Rank from the nearest to us to the farthest.', hr: 'Poredaj od najbližeg do najudaljenijeg od nas.' },
       items: [ { en: 'the International Space Station', hr: 'Međunarodna svemirska postaja' }, { en: 'the Moon', hr: 'Mjesec' }, { en: 'the Sun', hr: 'Sunce' }, { en: 'the planet Neptune', hr: 'planet Neptun' }, { en: 'the star Proxima Centauri', hr: 'zvijezda Proxima Centauri' } ],
-      explain: { en: 'The space station circles only about 400 km above us, the Moon is about 384 000 km away, the Sun 150 million km, Neptune about 4.5 billion km, and Proxima Centauri, the nearest star after the Sun, about 40 000 billion km. Light needs 1.3 s from the Moon, 8 minutes from the Sun, about 4 hours from Neptune and 4.2 years from Proxima Centauri.',
-                 hr: 'Svemirska postaja kruži samo oko 400 km iznad nas, Mjesec je udaljen oko 384 000 km, Sunce 150 milijuna km, Neptun oko 4,5 milijardi km, a Proxima Centauri, najbliža zvijezda nakon Sunca, oko 40 000 milijardi km. Svjetlosti treba 1,3 s od Mjeseca, 8 minuta od Sunca, oko 4 sata od Neptuna i 4,2 godine od Proxime Centauri.' } },
+      explain: { en: 'The space station circles only about 400 km above us. The Moon is about 384 000 km away and the Sun 150 million km. Neptune is about 4.5 billion km away, and Proxima Centauri, the nearest star after the Sun, about 40 000 billion km. Light needs 1.3 s from the Moon, 8 minutes from the Sun, about 4 hours from Neptune and 4.2 years from Proxima Centauri.',
+                 hr: 'Svemirska postaja kruži samo oko 400 km iznad nas. Mjesec je udaljen oko 384 000 km, a Sunce 150 milijuna km. Neptun je udaljen oko 4,5 milijardi km, a Proxima Centauri, najbliža zvijezda nakon Sunca, oko 40 000 milijardi km. Svjetlosti treba 1,3 s od Mjeseca, 8 minuta od Sunca, oko 4 sata od Neptuna i 4,2 godine od Proxime Centauri.' } },
 
     /* ---------- SCIENCE / KAKO ZNANOST RADI ---------- */
     { id: 't2-two-variables-at-once', topic: 'science', type: 'mc', format: 'troubleshoot', level: 2,
@@ -413,8 +413,8 @@
       answer: 0,
       explain: { en: 'In a fair test you change only one variable (here the length) and keep all the others the same: the mass, the angle of release, the way of timing. Only then can a change in the result be put down to that one variable. Iva\'s conclusion happens to be true, but her experiment does not show it, because the heavier weight might have been the cause.',
                  hr: 'U ispravno osmišljenom pokusu mijenjaš samo jednu varijablu (ovdje duljinu), a sve ostale držiš jednakima: masu, kut otklona, način mjerenja vremena. Samo se tada promjena rezultata može pripisati toj jednoj varijabli. Ivin je zaključak slučajno točan, ali ga njezin pokus ne dokazuje jer je uzrok mogao biti i teži uteg.' },
-      misconception: { en: '"The conclusion is right, so the experiment is fine." A conclusion is worth only as much as the test behind it; with two variables changed at once it does not follow from the data.',
-                       hr: '„Zaključak je točan, dakle pokus je dobar.“ Zaključak vrijedi samo onoliko koliko vrijedi pokus na kojem se temelji; kad se odjednom promijene dvije varijable, on ne slijedi iz podataka.' } },
+      misconception: { en: '"The conclusion is right, so the experiment is fine." A conclusion is worth only as much as the test behind it. When two variables change at once, the conclusion does not follow from the data.',
+                       hr: '„Zaključak je točan, dakle pokus je dobar.“ Zaključak vrijedi samo onoliko koliko vrijedi pokus na kojem se temelji. Kad se odjednom promijene dvije varijable, zaključak ne slijedi iz podataka.' } },
 
     { id: 't2-which-is-hypothesis', topic: 'science', type: 'mc', level: 1,
       q: { en: 'A class is studying how ice melts. Which sentence is a hypothesis that an experiment can test?',

@@ -127,8 +127,8 @@
     ],
 
     funFact: {
-      en: 'A lightning bolt carries a current of around 30 000 A and heats the air in its path to about 30 000 °C, roughly five times hotter than the surface of the Sun. Yet the whole flash lasts only a few tenths of a second.',
-      hr: 'Munja nosi struju jakosti oko 30 000 A i zagrije zrak na svom putu na oko 30 000 °C, otprilike pet puta više od temperature Sunčeve površine. Ipak, cijeli bljesak traje samo nekoliko desetinki sekunde.'
+      en: 'A lightning bolt carries a current of around 30 000 A. It heats the air in its path to about 30 000 °C, roughly five times hotter than the surface of the Sun. Yet the whole flash lasts only a few tenths of a second.',
+      hr: 'Munja nosi struju jakosti oko 30 000 A. Zrak na svom putu zagrije na oko 30 000 °C, otprilike pet puta više od temperature Sunčeve površine. Ipak, cijeli bljesak traje samo nekoliko desetinki sekunde.'
     },
 
     experiment: {
@@ -156,8 +156,8 @@
         ]
       },
       explain: {
-        en: 'Current flows only around a complete, closed loop. The paper clip closes or opens that loop, exactly like the light switch on your wall. Metals such as the coin and key conduct well and the bulb shines; the graphite in the pencil lead conducts a little, so the bulb glows dimly; the eraser and plastic ruler are insulators and nothing happens.',
-        hr: 'Struja teče samo kroz potpunu, zatvorenu petlju. Spajalica tu petlju zatvara ili otvara, baš kao sklopka za svjetlo na zidu. Metali poput kovanice i ključa dobro vode struju i žaruljica svijetli; grafit u mini olovke vodi slabo, pa žaruljica svijetli prigušeno; gumica i plastično ravnalo su izolatori i ništa se ne događa.'
+        en: 'Current flows only around a complete, closed loop. The paper clip closes or opens that loop, exactly like the light switch on your wall. Metals such as the coin and the key conduct well, and the bulb shines. The graphite in the pencil lead conducts a little, so the bulb glows dimly. The eraser and the plastic ruler are insulators, so nothing happens.',
+        hr: 'Struja teče samo kroz potpunu, zatvorenu petlju. Spajalica tu petlju zatvara ili otvara, baš kao sklopka za svjetlo na zidu. Metali poput kovanice i ključa dobro vode struju i žaruljica svijetli. Grafit u mini olovke vodi slabo, pa žaruljica svijetli prigušeno. Gumica i plastično ravnalo su izolatori, pa se ništa ne događa.'
       },
       safety: { en: 'Use batteries only, never the mains socket. Never join the two battery terminals directly with a wire: that is a short circuit and the wire and battery get hot.', hr: 'Upotrebljavaj samo baterije, nikad utičnicu. Nikad ne spajaj dva pola baterije izravno žicom: to je kratki spoj, pri kojem se žica i baterija zagriju.' }
     },

@@ -124,8 +124,8 @@
     ],
 
     funFact: {
-      en: 'When Usain Bolt ran 100 m in 9.58 s in 2009, his average speed was 10.4 m/s (37.6 km/h), but at his fastest moment he was moving at 12.4 m/s, about 44.7 km/h.',
-      hr: 'Kad je Usain Bolt 2009. godine istrčao 100 m za 9,58 s, srednja mu je brzina bila 10,4 m/s (37,6 km/h), a u najbržem trenutku trčao je brzinom 12,4 m/s, tj. oko 44,7 km/h.'
+      en: 'When Usain Bolt ran 100 m in 9.58 s in 2009, his average speed was 10.4 m/s (37.6 km/h). But at his fastest moment he was moving at 12.4 m/s, about 44.7 km/h.',
+      hr: 'Kad je Usain Bolt 2009. godine istrčao 100 m za 9,58 s, srednja mu je brzina bila 10,4 m/s (37,6 km/h). No u najbržem trenutku trčao je brzinom 12,4 m/s, što je oko 44,7 km/h.'
     },
 
     experiment: {

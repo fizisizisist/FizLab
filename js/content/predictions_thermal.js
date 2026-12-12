@@ -31,8 +31,8 @@
         answer: 0,
         try: { en: 'Choose "Heat it" and read "Pressure p (measured)" at 300 K. Then move "Temperature (heater / cooler)" to 600 K, watch how the particles move and read the pressure again.',
           hr: 'Odaberi „Zagrij“ i očitaj „Tlak p (izmjeren)“ pri 300 K. Zatim pomakni „Temperatura (grijač / hladilo)“ na 600 K, prati kako se čestice gibaju i ponovno očitaj tlak.' },
-        explain: { en: 'The particles do not grow, they get faster. A faster particle hits a wall harder and reaches it more often, so at constant volume the pressure grows in step with the temperature in kelvin: twice the kelvin temperature, twice the pressure.',
-          hr: 'Čestice ne postaju veće, nego brže. Brža čestica jače udari o stijenku i češće do nje stigne pa pri stalnom obujmu tlak raste razmjerno temperaturi u kelvinima: dvostruko viša temperatura u kelvinima, dvostruko veći tlak.' }
+        explain: { en: 'The particles do not grow, they get faster. A faster particle hits a wall harder and reaches it more often. So at constant volume the pressure grows in proportion to the temperature in kelvin: twice the kelvin temperature, twice the pressure.',
+          hr: 'Čestice ne postaju veće, nego brže. Brža čestica jače udari o stijenku i češće do nje stigne. Zato pri stalnom obujmu tlak raste razmjerno temperaturi u kelvinima: dvostruko viša temperatura u kelvinima, dvostruko veći tlak.' }
       }
     ],
 
@@ -93,8 +93,8 @@
           { en: 'About 70 °C, because the hot water is stronger', hr: 'Oko 70 °C jer je topla voda jača' }
         ],
         answer: 1,
-        try: { en: 'Choose "Mixing water", set "Hot water: mass m₁" to 0.2 kg, "Hot water: temperature T₁" to 90 °C, "Cold water: mass m₂" to 0.6 kg and "Cold water: temperature T₂" to 10 °C. Press "Pour together" and read "Temperature of the mixture".',
-          hr: 'Odaberi „Miješanje vode“, postavi „Topla voda: masa m₁“ na 0,2 kg, „Topla voda: temperatura T₁“ na 90 °C, „Hladna voda: masa m₂“ na 0,6 kg i „Hladna voda: temperatura T₂“ na 10 °C. Pritisni „Ulij zajedno“ i očitaj „Temperatura smjese“.' },
+        try: { en: 'Choose "Mixing water". Set "Hot water: mass m₁" to 0.2 kg and "Hot water: temperature T₁" to 90 °C. Then set "Cold water: mass m₂" to 0.6 kg and "Cold water: temperature T₂" to 10 °C. Press "Pour together" and read "Temperature of the mixture".',
+          hr: 'Odaberi „Miješanje vode“. Postavi „Topla voda: masa m₁“ na 0,2 kg i „Topla voda: temperatura T₁“ na 90 °C. Zatim postavi „Hladna voda: masa m₂“ na 0,6 kg i „Hladna voda: temperatura T₂“ na 10 °C. Pritisni „Ulij zajedno“ i očitaj „Temperatura smjese“.' },
         explain: { en: 'The hot water gives away exactly as much heat as the cold water takes in. There is three times as much cold water, so it warms by only 20 °C while the hot water cools by 60 °C. The result lies closer to the larger mass: (0.2 · 90 + 0.6 · 10) / 0.8 = 30 °C.',
           hr: 'Topla voda preda točno onoliko topline koliko hladna primi. Hladne vode ima tri puta više pa se zagrije samo za 20 °C, a topla se ohladi za 60 °C. Konačna temperatura bliža je temperaturi vode koje ima više: (0,2 · 90 + 0,6 · 10) / 0,8 = 30 °C.' }
       }

@@ -54,8 +54,8 @@
     id: 'projectile',
     title: { en: 'Throwing Things', hr: 'Hitci' },
     summary: {
-      en: 'Drop one ball and throw another sideways, aim a cannon at a target on Earth, the Moon or Mars, and find out whether a ball thrown up, sideways or down hits the ground fastest.',
-      hr: 'Pusti jednu kuglicu, a drugu baci vodoravno; gađaj metu topom na Zemlji, Mjesecu ili Marsu; otkrij koja kuglica udara o tlo najvećom brzinom – bačena uvis, vodoravno ili prema dolje.'
+      en: 'Drop one ball and throw another sideways. Aim a cannon at a target on Earth, the Moon or Mars. Then find out whether a ball thrown up, sideways or down hits the ground fastest.',
+      hr: 'Pusti jednu kuglicu, a drugu baci vodoravno. Gađaj metu topom na Zemlji, Mjesecu ili Marsu. Zatim otkrij koja kuglica udara o tlo najvećom brzinom – bačena uvis, vodoravno ili prema dolje.'
     },
     tasks: [
       { en: 'Drop and throw: before you press Play, predict which ball lands first. Then double the throwing speed. What changes: the time, the distance, or both?', hr: 'Pusti i baci: prije pokretanja predvidi koja će kuglica prva pasti. Zatim udvostruči brzinu bacanja. Što se mijenja: vrijeme, domet ili oboje?' },

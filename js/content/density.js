@@ -150,8 +150,8 @@
         ]
       },
       explain: {
-        en: 'Each liquid floats on the denser one below it: honey (about 1.4 g/cm³) at the bottom, water (1.0 g/cm³) in the middle, oil (0.92 g/cm³) on top. Each object sinks until it reaches a liquid denser than itself: the coin falls to the bottom, the grape (about 1.1 g/cm³) stops on the honey, the plastic brick sits between water and oil, and the cork floats on everything.',
-        hr: 'Svaka tekućina pluta na gušćoj ispod sebe: med (oko 1,4 g/cm³) na dnu, voda (1,0 g/cm³) u sredini, ulje (0,92 g/cm³) na vrhu. Svaki predmet tone dok ne dođe do tekućine gušće od sebe: kovanica pada na dno, zrno grožđa (oko 1,1 g/cm³) zaustavlja se na medu, plastična kockica zaustavi se između vode i ulja, a pluto pluta na vrhu.'
+        en: 'Each liquid floats on the denser one below it: honey (about 1.4 g/cm³) at the bottom, water (1.0 g/cm³) in the middle, oil (0.92 g/cm³) on top. Each object sinks until it reaches a liquid denser than itself. The coin falls to the bottom, and the grape (about 1.1 g/cm³) stops on the honey. The plastic brick stays between the water and the oil, and the cork floats on top of everything.',
+        hr: 'Svaka tekućina pluta na gušćoj ispod sebe: med (oko 1,4 g/cm³) na dnu, voda (1,0 g/cm³) u sredini, ulje (0,92 g/cm³) na vrhu. Svaki predmet tone dok ne dođe do tekućine gušće od sebe. Kovanica pada na dno, a zrno grožđa (oko 1,1 g/cm³) zaustavi se na medu. Plastična kockica ostane između vode i ulja, a pluto pluta na vrhu.'
       },
       safety: { en: 'Food colouring stains clothes and tablecloths, so cover the table and wear an old T-shirt.', hr: 'Jestiva boja ostavlja mrlje na odjeći i stolnjaku, pa zaštiti stol i obuci staru majicu.' }
     },

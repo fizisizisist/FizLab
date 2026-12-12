@@ -122,8 +122,8 @@
     ],
 
     funFact: {
-      en: 'According to the ancient writer Plutarch, Archimedes once used a system of levers and pulleys to drag a fully loaded ship across the beach by himself, pulling on a single rope while sitting down.',
-      hr: 'Prema antičkom piscu Plutarhu, Arhimed je jednom pomoću sustava poluga i kolotura sam povukao potpuno natovaren brod po obali, a pritom je sjedio i vukao samo jedno uže.'
+      en: 'According to the ancient writer Plutarch, Archimedes once dragged a fully loaded ship across the beach by himself. He used a system of levers and pulleys and pulled on a single rope while sitting down.',
+      hr: 'Prema antičkom piscu Plutarhu, Arhimed je jednom sam povukao potpuno natovaren brod po obali. Služio se sustavom poluga i kolotura, a pritom je sjedio i vukao samo jedno uže.'
     },
 
     experiment: {

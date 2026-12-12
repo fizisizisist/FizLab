@@ -129,8 +129,8 @@
     ],
 
     funFact: {
-      en: 'A single 50 g bar of chocolate stores roughly 1000 kJ of chemical energy. If your body could turn all of it into lifting work, it would carry a 50 kg person about 2 km straight up, higher than Dinara, the highest peak in Croatia (1831 m).',
-      hr: 'U jednoj čokoladi od 50 g pohranjeno je oko 1000 kJ kemijske energije. Kad bi tvoje tijelo svu tu energiju pretvorilo u rad dizanja, podiglo bi osobu mase 50 kg oko 2 km uvis, više od Dinare, najvišeg vrha Hrvatske (1831 m).'
+      en: 'A single 50 g bar of chocolate stores roughly 1000 kJ of chemical energy. If your body could turn all of it into the work of lifting, it would carry a 50 kg person about 2 km straight up. That is higher than Dinara, the highest peak in Croatia (1831 m).',
+      hr: 'U jednoj čokoladi od 50 g pohranjeno je oko 1000 kJ kemijske energije. Kad bi tvoje tijelo svu tu energiju pretvorilo u rad dizanja, podiglo bi osobu mase 50 kg oko 2 km uvis. To je više od Dinare, najvišeg vrha Hrvatske (1831 m).'
     },
 
     experiment: {

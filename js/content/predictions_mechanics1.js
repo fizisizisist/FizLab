@@ -45,8 +45,8 @@
         answer: 2,
         try: { en: 'Choose "Pulleys" and "Block and tackle (n = 4)". Move "Rope pulled s" to 4 m. Compare "Work in (force × your distance)" with "Work of lifting straight up G · h".',
           hr: 'Odaberi „Koloture“ i „Koloturnik (n = 4)“. Pomakni „Povučeno uže s“ na 4 m. Usporedi „Uloženi rad (sila × tvoj put)“ i „Rad dizanja ravno uvis G · h“.' },
-        explain: { en: 'Four rope segments share the load, so you pull with G / 4 = 49 N. But to raise the load by 1 m you must pull 4 m of rope: 49 N × 4 m = 196 J, the same as lifting 196 N straight up by 1 m. Machines save force, never work.',
-          hr: 'Teret drže četiri dijela užeta pa vučeš silom G / 4 = 49 N. No da teret podigneš za 1 m, moraš povući 4 m užeta: 49 N × 4 m = 196 J, isto kao kad teret težine 196 N podigneš ravno uvis za 1 m. Jednostavni strojevi štede silu, ali nikad rad.' }
+        explain: { en: 'Four rope segments share the load, so you pull with G / 4 = 49 N. But to raise the load by 1 m, you must pull 4 m of rope. The work is 49 N × 4 m = 196 J, the same as lifting 196 N straight up by 1 m. Machines save force, never work.',
+          hr: 'Teret drže četiri dijela užeta pa vučeš silom G / 4 = 49 N. No da teret podigneš za 1 m, moraš povući 4 m užeta. Rad je 49 N × 4 m = 196 J, isto kao kad teret težine 196 N podigneš ravno uvis za 1 m. Jednostavni strojevi štede silu, ali nikad rad.' }
       },
       {
         q: { en: 'You lift a 20 kg load (weight 196 N) with one fixed pulley hanging from a beam. How big a force do you need on the rope?',

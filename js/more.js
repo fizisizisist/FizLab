@@ -15,9 +15,9 @@ window.FizMore = (function () {
   // =====================================================================================
   function hubCards(hub) {
     const t = A.t, tr = A.tr;
-    const q = k => ({ title: t('quick.' + k + '.t'), desc: t('quick.' + k + '.d'), href: '#' + k });
-    const h = (k, href, onclick) => ({ title: t('hub.cards.' + k + '.t'), desc: t('hub.cards.' + k + '.d'), href, onclick });
-    const simCard = (topicId, simId) => (Sims.byId[simId] && Content.byId[topicId]) ? { title: tr(Sims.byId[simId].title), desc: tr(Sims.byId[simId].summary), href: '#' + topicId + '-sim-' + simId } : null;
+    const q = k => ({ title: t('quick.' + k + '.t'), desc: t('quick.' + k + '.d'), href: '#' + k, icon: k });
+    const h = (k, href, onclick) => ({ title: t('hub.cards.' + k + '.t'), desc: t('hub.cards.' + k + '.d'), href, onclick, icon: k });
+    const simCard = (topicId, simId) => (Sims.byId[simId] && Content.byId[topicId]) ? { title: tr(Sims.byId[simId].title), desc: tr(Sims.byId[simId].summary), href: '#' + topicId + '-sim-' + simId, icon: simId } : null;
     const kind = k => () => { if (window.FizExt && FizExt.setPracticeKind) FizExt.setPracticeKind(k); };
     if (hub === 'train') return [
       Object.assign(q('practice'), { onclick: kind('all') }),
@@ -34,10 +34,44 @@ window.FizMore = (function () {
     if (hub === 'reference') return [q('glossary'), q('formulas'), q('flashcards'), q('scientists'), q('converter')];
     return [];
   }
+  // hub card icons (24 px line icons, same style as the topic icons) and their tint
+  const HUB_ICON = {
+    practice: ['c1', '<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/>'],
+    graphs: ['c3', '<path d="M4 4v16h16"/><path d="M7 15l4-4 3 3 5-6"/>'],
+    stories: ['c2', '<path d="M5 4h14v12H9l-4 4z"/><path d="M9 8h6M9 11h4"/>'],
+    concepts: ['c4', '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.5.4.5 1 .5 1.6V16h6v-.5c0-.6 0-1.2.5-1.6A6 6 0 0 0 12 3z"/>'],
+    drills: ['c7', '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>'],
+    exam: ['c1', '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 13l2 2 4-4"/>'],
+    check: ['c3', '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>'],
+    mix: ['c5', '<path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4"/><path d="M18 4l3 3-3 3M18 14l3 3-3 3"/>'],
+    challenge: ['c2', '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><path d="M12 13l1 2 2 .3-1.5 1.4.4 2.1-1.9-1-1.9 1 .4-2.1L9 15.3l2-.3z"/>'],
+    experiments: ['c3', '<path d="M9 3h6M10 3v6L5 19a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7.5 15h9"/>'],
+    homelab: ['c6', '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>'],
+    stopwatch: ['c8', '<circle cx="12" cy="14" r="7"/><path d="M12 10v4l2 2M10 3h4M18 7l1.5-1.5"/>'],
+    datalab: ['c1', '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 4v16"/>'],
+    tonegen: ['c5', '<path d="M4 10v4h3l5 4V6L7 10z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/>'],
+    sensors: ['c7', '<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>'],
+    inquiry: ['c4', '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>'],
+    measure: ['c2', '<path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/>'],
+    glossary: ['c1', '<path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/>'],
+    formulas: ['c7', '<path d="M17 5H7l6 7-6 7h10"/>'],
+    flashcards: ['c3', '<rect x="7" y="3" width="14" height="11" rx="2"/><path d="M4 7v11a2 2 0 0 0 2 2h11"/>'],
+    scientists: ['c2', '<circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21 20a6 6 0 0 0-4-5.6"/>'],
+    converter: ['c5', '<path d="M4 8h14l-4-4M20 16H6l4 4"/>']
+  };
+  const svg = (paths, size) => `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
+  const ARROW = '<path d="M5 12h14M13 6l6 6-6 6"/>';
   function cardGrid(cards) {
     const el = A.el;
     const g = el('div', { class: 'quick-grid' });
-    cards.forEach(c => g.appendChild(el('a', { class: 'quick-card', href: c.href, onclick: c.onclick || null }, [el('h3', { text: c.title }), el('p', { text: c.desc })])));
+    cards.forEach(c => {
+      const [tint, icon] = HUB_ICON[c.icon] || ['c1', HUB_ICON.practice[1]];
+      g.appendChild(el('a', { class: 'quick-card', href: c.href, onclick: c.onclick || null, style: `--tint: var(--${tint})` }, [
+        el('span', { class: 'qc-icon', html: svg(icon, 24) }),
+        el('span', { class: 'qc-body' }, [el('h3', { text: c.title }), el('p', { text: c.desc })]),
+        el('span', { class: 'qc-go', html: svg(ARROW, 20) })
+      ]));
+    });
     return g;
   }
   function renderHub(main, hub) {

@@ -186,7 +186,7 @@
         { myth: { en: 'A lever saves work; you get something for nothing.', hr: 'Poluga štedi rad; nešto dobivaš besplatno.' },
           truth: { en: 'A lever reduces the force you need, but your end of the lever has to move a longer distance. Force times distance, the work, stays the same; the golden rule of mechanics says no simple machine saves work.', hr: 'Poluga smanjuje potrebnu silu, ali tvoj kraj poluge mora prijeći dulji put. Umnožak sile i puta, rad, ostaje isti; zlatno pravilo mehanike kaže da nijedan jednostavni stroj ne štedi rad.' } },
         { myth: { en: 'The fulcrum of a lever is always in the middle.', hr: 'Oslonac poluge uvijek je u sredini.' },
-          truth: { en: 'The fulcrum can be at one end, as in a wheelbarrow or a nutcracker, and the force can even act between the fulcrum and the load, as in tweezers or a fishing rod. Only the ratio of the two arms matters.', hr: 'Oslonac može biti na jednom kraju, kao kod tačaka ili krckalice za orahe, a sila može djelovati i između oslonca i tereta, kao kod pincete ili ribičkog štapa. Važan je samo omjer dvaju krakova.' } },
+          truth: { en: 'The fulcrum can be at one end, as in a wheelbarrow or a nutcracker. The force can even act between the fulcrum and the load, as in tweezers or a fishing rod. Only the ratio of the two arms matters.', hr: 'Oslonac može biti na jednom kraju, kao kod tačaka ili krckalice za orahe. Sila može djelovati čak i između oslonca i tereta, kao kod pincete ili ribičkog štapa. Važan je samo omjer dvaju krakova.' } },
         { myth: { en: 'Every pulley halves the force you need.', hr: 'Svaka kolotura upola smanjuje potrebnu silu.' },
           truth: { en: 'A fixed pulley only changes the direction of the pull: you still pull with the full weight of the load, just downwards instead of upwards. Only a movable pulley, or a combination of pulleys, reduces the force.', hr: 'Nepomična kolotura samo mijenja smjer sile: i dalje vučeš silom jednakom težini tereta, samo prema dolje umjesto prema gore. Tek pomična kolotura ili koloturnik smanjuju silu.' } }
       ]
@@ -323,7 +323,7 @@
         { myth: { en: 'A louder sound has a higher pitch.', hr: 'Glasniji zvuk ima viši ton.' },
           truth: { en: 'Loudness and pitch are different things. Loudness depends on the amplitude of the vibration and pitch on its frequency: a big drum is loud but low, a quiet whistle is soft but high.', hr: 'Glasnoća i visina tona različite su stvari. Glasnoća ovisi o amplitudi titranja, a visina tona o frekvenciji: veliki bubanj zvuči glasno, ali duboko, a tihi zvižduk zvuči slabo, ali visoko.' } },
         { myth: { en: 'A wave carries the water along with it.', hr: 'Val nosi vodu sa sobom.' },
-          truth: { en: 'A wave carries energy, not matter. A cork on a pond bobs up and down as waves pass and stays roughly in the same place, and the air in a room does not blow across it when someone speaks.', hr: 'Val prenosi energiju, a ne tvar. Čep na ribnjaku diže se i spušta dok valovi prolaze i ostaje otprilike na istom mjestu, a kad netko govori, zrak ne struji preko cijele sobe.' } }
+          truth: { en: 'A wave carries energy, not matter. A cork on a pond bobs up and down as waves pass, but it stays roughly in the same place. In the same way, when someone speaks, the air does not blow across the room.', hr: 'Val prenosi energiju, a ne tvar. Čep na ribnjaku diže se i spušta dok valovi prolaze, ali ostaje otprilike na istom mjestu. Isto tako, kad netko govori, zrak ne struji preko cijele sobe.' } }
       ]
     },
 

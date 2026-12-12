@@ -382,8 +382,8 @@
         answer: 0,
         try: { en: 'Choose "Lift the rock" and set "Rock weight F₁" to 1000 N. Move "Fulcrum position (from the rock)" from 2 m to 0.5 m and watch "Force needed".',
           hr: 'Odaberi „Podigni kamen“ i postavi „Težina kamena F₁“ na 1000 N. Pomakni „Udaljenost oslonca od kamena“ s 2 m na 0,5 m i prati „Potrebna sila“.' },
-        explain: { en: 'For a lever F₁·d₁ = F₂·d₂. With the fulcrum near the rock your arm of the lever is much longer than the arm of the rock, so a small force is enough: about 143 N instead of 1000 N. In return your hand moves a longer way.',
-          hr: 'Za polugu vrijedi F₁·d₁ = F₂·d₂. Kad je oslonac blizu kamena, krak tvoje sile mnogo je dulji od kraka težine kamena pa je dovoljna mala sila: oko 143 N umjesto 1000 N. Zauzvrat ruka mora prijeći dulji put.' }
+        explain: { en: 'For a lever F₁·d₁ = F₂·d₂. With the fulcrum near the rock, your arm of the lever is much longer than the arm of the rock. So a small force is enough: about 143 N instead of 1000 N. In return your hand moves a longer way.',
+          hr: 'Za polugu vrijedi F₁·d₁ = F₂·d₂. Kad je oslonac blizu kamena, krak tvoje sile mnogo je dulji od kraka težine kamena. Zato je dovoljna mala sila: oko 143 N umjesto 1000 N. Zauzvrat ruka mora prijeći dulji put.' }
       }
     ],
 

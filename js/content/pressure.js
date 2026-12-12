@@ -153,8 +153,8 @@
         ]
       },
       explain: {
-        en: 'In the bottle the pressure grows with depth, so the water near the bottom is pushed out hardest and that jet shoots farthest; as the level falls, every jet gets weaker. The card stays on the glass because the atmosphere pushes up on it with about 10 N per square centimetre, far more than the weight of the water pressing down. A little air leaking in breaks the trick, so the card must seal the rim.',
-        hr: 'U boci tlak raste s dubinom, pa vodu blizu dna tlak najjače istiskuje i taj mlaz doseže najdalje; kako razina pada, svi mlazovi slabe. Razglednica ostaje na čaši jer je atmosferski tlak gura prema gore silom od oko 10 N na svaki kvadratni centimetar, a to je mnogo više od težine vode koja je pritišće prema dolje. Ako uđe i malo zraka, trik ne uspijeva, pa razglednica mora dobro prianjati uz rub čaše.'
+        en: 'In the bottle the pressure grows with depth, so the water near the bottom is pushed out hardest and that jet shoots farthest; as the level falls, every jet gets weaker. The card stays on the glass because the atmosphere pushes up on it with about 10 N per square centimetre. That is far more than the weight of the water pressing down. A little air leaking in breaks the trick, so the card must seal the rim.',
+        hr: 'U boci tlak raste s dubinom, pa vodu blizu dna tlak najjače istiskuje i taj mlaz doseže najdalje; kako razina pada, svi mlazovi slabe. Razglednica ostaje na čaši jer je atmosferski tlak gura prema gore silom od oko 10 N na svaki kvadratni centimetar. To je mnogo više od težine vode koja je pritišće prema dolje. Ako uđe i malo zraka, trik ne uspijeva, pa razglednica mora dobro prianjati uz rub čaše.'
       },
       safety: { en: 'Let an adult make the holes, and do both experiments over a sink or outside: things will get wet.', hr: 'Rupe neka buši odrasla osoba, a oba pokusa izvedi iznad sudopera ili vani jer će se sve smočiti.' }
     },
